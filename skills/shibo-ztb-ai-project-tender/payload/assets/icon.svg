@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="人工智能项目招标助手图标">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17093C"/>
+      <stop offset="1" stop-color="#5B2FD6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="48" y="48" width="928" height="928" rx="150" ry="150" fill="url(#base)"/>
+
+  <polygon points="820,48 976,48 976,206" fill="#8B6AE8"/>
+  <polygon points="820,48 976,206 820,206" fill="#BAA5F5"/>
+
+  <g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+    <line x1="300" y1="336" x2="512" y2="268"/>
+    <line x1="300" y1="336" x2="512" y2="386"/>
+    <line x1="300" y1="336" x2="512" y2="504"/>
+    <line x1="300" y1="336" x2="512" y2="622"/>
+    <line x1="300" y1="336" x2="512" y2="740"/>
+    <line x1="300" y1="470" x2="512" y2="268"/>
+    <line x1="300" y1="470" x2="512" y2="386"/>
+    <line x1="300" y1="470" x2="512" y2="504"/>
+    <line x1="300" y1="470" x2="512" y2="622"/>
+    <line x1="300" y1="470" x2="512" y2="740"/>
+    <line x1="300" y1="604" x2="512" y2="268"/>
+    <line x1="300" y1="604" x2="512" y2="386"/>
+    <line x1="300" y1="604" x2="512" y2="504"/>
+    <line x1="300" y1="604" x2="512" y2="622"/>
+    <line x1="300" y1="604" x2="512" y2="740"/>
+    <line x1="300" y1="738" x2="512" y2="268"/>
+    <line x1="300" y1="738" x2="512" y2="386"/>
+    <line x1="300" y1="738" x2="512" y2="504"/>
+    <line x1="300" y1="738" x2="512" y2="622"/>
+    <line x1="300" y1="738" x2="512" y2="740"/>
+    <line x1="512" y1="268" x2="724" y2="386"/>
+    <line x1="512" y1="268" x2="724" y2="518"/>
+    <line x1="512" y1="268" x2="724" y2="650"/>
+    <line x1="512" y1="386" x2="724" y2="386"/>
+    <line x1="512" y1="386" x2="724" y2="518"/>
+    <line x1="512" y1="386" x2="724" y2="650"/>
+    <line x1="512" y1="504" x2="724" y2="386"/>
+    <line x1="512" y1="504" x2="724" y2="518"/>
+    <line x1="512" y1="504" x2="724" y2="650"/>
+    <line x1="512" y1="622" x2="724" y2="386"/>
+    <line x1="512" y1="622" x2="724" y2="518"/>
+    <line x1="512" y1="622" x2="724" y2="650"/>
+    <line x1="512" y1="740" x2="724" y2="386"/>
+    <line x1="512" y1="740" x2="724" y2="518"/>
+    <line x1="512" y1="740" x2="724" y2="650"/>
+  </g>
+
+  <g fill="#FFFFFF">
+    <circle cx="300" cy="336" r="20"/>
+    <circle cx="300" cy="470" r="20"/>
+    <circle cx="300" cy="604" r="20"/>
+    <circle cx="300" cy="738" r="20"/>
+    <circle cx="724" cy="386" r="20"/>
+    <circle cx="724" cy="518" r="20"/>
+    <circle cx="724" cy="650" r="20"/>
+  </g>
+  <g fill="#FFDE8C">
+    <circle cx="512" cy="268" r="24"/>
+    <circle cx="512" cy="386" r="24"/>
+    <circle cx="512" cy="504" r="24"/>
+    <circle cx="512" cy="622" r="24"/>
+    <circle cx="512" cy="740" r="24"/>
+  </g>
+
+  <line x1="240" y1="852" x2="800" y2="852" stroke="#FFDE8C" stroke-width="20" stroke-linecap="round"/>
+</svg>
